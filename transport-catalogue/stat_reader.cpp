@@ -1,5 +1,4 @@
 #include "stat_reader.h"
-
 #include <iomanip>
 #include <ostream>
 

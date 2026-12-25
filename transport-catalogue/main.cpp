@@ -1,8 +1,8 @@
 #include <iostream>
 #include <string>
-
 #include "input_reader.h"
 #include "stat_reader.h"
+#include "transport_catalogue.h"
 
 int main() {
     transport_catalogue::catalogue::TransportCatalogue catalogue;
@@ -26,8 +26,14 @@ int main() {
     int stat_request_count;
     std::cin >> stat_request_count >> std::ws;
 
-    for (int i = 0; i < stat_request_count; ++i) {std::string line; std::getline(std::cin, line);
+    for (int i = 0; i < stat_request_count; ++i) {
+        std::string line;
+        std::getline(std::cin, line);
 
-        transport_catalogue::stat_reader::ParseAndPrintStat(catalogue, line, std::cout);
+        transport_catalogue::stat_reader::ParseAndPrintStat(
+            catalogue, line, std::cout
+        );
     }
+
+    return 0;
 }

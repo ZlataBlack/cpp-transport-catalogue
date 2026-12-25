@@ -25,6 +25,7 @@ struct CommandDescription {
 };
 
 } 
+
 class InputReader {
 public:
     void ParseLine(std::string_view line);
